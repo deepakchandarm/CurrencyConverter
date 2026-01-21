@@ -1,21 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RunSettings>
-  <DataCollectionRunSettings>
-    <DataCollectors>
-      <DataCollector friendlyName="XPlat Code Coverage">
-        <Configuration>
-          <Format>coverage</Format>
-          
-          <!-- Exclude specific files -->
-          <ExcludeByFile>**/Microsoft.*</ExcludeByFile>
-          <ExcludeByFile>**/System.*</ExcludeByFile>
-          
-          <!-- Exclude specific attributes -->
-          <ExcludeByAttribute>GeneratedCodeAttribute</ExcludeByAttribute>
-          <ExcludeByAttribute>ExcludeFromCodeCoverageAttribute</ExcludeByAttribute>
-          
-        </Configuration>
-      </DataCollector>
-    </DataCollectors>
-  </DataCollectionRunSettings>
+	<DataCollectionRunSettings>
+		<DataCollectors>
+			<DataCollector friendlyName="XPlat Code Coverage">
+				<Configuration>
+
+					<!-- Output -->
+					<Format>cobertura</Format>
+
+					<!-- Assembly-level exclusions -->
+					<Exclude>
+						[Microsoft.AspNetCore.OpenApi*]*;
+						[Microsoft.*]*;
+						[System.*]*;
+						[*Test*]*
+					</Exclude>
+
+					<!-- File-level exclusions -->
+					<ExcludeByFile>
+						**/obj/**;
+						**/*.generated.cs
+					</ExcludeByFile>
+
+					<!-- Attribute-based exclusions -->
+					<ExcludeByAttribute>
+						GeneratedCodeAttribute;
+						CompilerGeneratedAttribute;
+						ExcludeFromCodeCoverageAttribute
+					</ExcludeByAttribute>
+
+				</Configuration>
+			</DataCollector>
+		</DataCollectors>
+	</DataCollectionRunSettings>
 </RunSettings>

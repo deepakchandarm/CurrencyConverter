@@ -218,10 +218,7 @@ var assemblies = [
       { "name": "CurrencyConverter.Application.Providers.ProviderContext", "rp": "CurrencyConverter_ProviderContext.html", "cl": 1, "ucl": 2, "cal": 3, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Caching.MemoryCacheService", "rp": "CurrencyConverter_MemoryCacheService.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Context.HttpProviderContextAccessor", "rp": "CurrencyConverter_HttpProviderContextAccessor.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 31, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "CurrencyConverter.Infrastructure.Controllers.ApiControllerBase", "rp": "CurrencyConverter_ApiControllerBase.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 13, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "CurrencyConverter.Infrastructure.Controllers.JwtController", "rp": "CurrencyConverter_JwtController.html", "cl": 0, "ucl": 19, "cal": 19, "tl": 39, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Controllers.RatesController", "rp": "CurrencyConverter_RatesController.html", "cl": 0, "ucl": 42, "cal": 42, "tl": 110, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "CurrencyConverter.Infrastructure.Controllers.RatesV2Controller", "rp": "CurrencyConverter_RatesV2Controller.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Domain.Exceptions.InvalidCurrencyException", "rp": "CurrencyConverter_InvalidCurrencyException.html", "cl": 4, "ucl": 1, "cal": 5, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Domain.Models.CurrencyConversionRequest", "rp": "CurrencyConverter_CurrencyConversionRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyConverter.Infrastructure.Domain.Models.CurrencyConversionResponse", "rp": "CurrencyConverter_CurrencyConversionResponse.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -341,12 +338,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "CurrencyConverter", "class": "CurrencyConverter.Infrastructure.Controllers.ApiControllerBase", "reportPath": "CurrencyConverter_ApiControllerBase.html", "methodName": "get_ClientId()", "methodShortName": "get_ClientId()", "fileIndex": 0, "line": 11,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
     ]},
   {
     "assembly": "CurrencyConverter", "class": "Microsoft.AspNetCore.OpenApi.Generated", "reportPath": "CurrencyConverter_Generated.html", "methodName": "NormalizeDocId(System.String)", "methodShortName": "NormalizeDocId(...)", "fileIndex": 0, "line": 320,

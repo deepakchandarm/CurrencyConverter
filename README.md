@@ -4,6 +4,7 @@
 
 - .NET SDK 10.0 or later
 - Internet access (required to reach the Frankfurter API)
+- Visual Studio 2022 or later / VS Code (optional)
 
 ## Running the Application
 
@@ -37,6 +38,16 @@ The API will start on the configured port. Swagger UI is available in Developmen
 	- `appsettings.Production.json`
 - The configuration property `IsExchangeRateMocked` can be set to `true` to use mocked exchange rates for testing purposes.
 Setting it to `true` will make the `Factory` to return the `MockExchangeRateProvider` instead of the `FrankfurterExchangeRateProvider`.
+
+## Covereage Report
+
+- The generated report is present in the below directory
+	- ./coveragereport/index.html
+- Note: **Even after adding runsettings file, the Source Generated and tests could not be properly excluded from the coverage**
+- To run coverlet, run the following command:
+	- dotnet test CurrencyConverter.Test --collect:"XPlat Code Coverage" --settings "./coverlet.runsettings" --results-directory ./TestResults
+- To generate the coverage report, run the following command:
+	- reportgenerator -reports:**/coverage.cobertura.xml -targetdir:coveragereport -reporttypes:Html -verbosity:Warning
 
 ---
 
@@ -179,4 +190,5 @@ Rate limiting is enforced **per client** (`client_id`) and **per role**:
 - Validates:
 	- Authentication & authorization
 	- Routing & middleware
+	- Validation in Controllers
 
